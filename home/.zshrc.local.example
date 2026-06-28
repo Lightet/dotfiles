@@ -1,0 +1,9 @@
+# This file is intentionally not installed automatically.
+# Copy to ~/.zshrc.local for machine-specific settings.
+
+# export ANTHROPIC_BASE_URL="https://example.com"
+# export ANTHROPIC_AUTH_TOKEN="set-this-outside-git"
+
+# ssh_bucket() {
+#   ssh -t bucket "$@"
+# }
